@@ -1,0 +1,23 @@
+{
+  "name": "secure-api-surface",
+  "owner": {
+    "name": "Wanbinyu",
+    "url": "https://github.com/Wanbinyu"
+  },
+  "metadata": {
+    "description": "Product-oriented HTTP API security review (object/function authz, oversharing, mass assignment). Use for public or authenticated APIs, \"/api-secure\", \"BOLA\", \"BFLA\", \"IDOR\", \"API security review\", ...",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "secure-api-surface",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Product-oriented HTTP API security review (object/function authz, oversharing, mass assignment). Use for public or authenticated APIs, \"/api-secure\", \"BOLA\", \"BFLA\", \"IDOR\", \"API security review\", ...",
+      "keywords": [
+        "agent-skills",
+        "secure-api-surface"
+      ]
+    }
+  ]
+}
